@@ -114,3 +114,10 @@ none and also agreed. The receipt is
 `artifacts/mobil-20261118/logical-validation.json`. CUDA compilation also passed
 for the A100 (`sm_80`) resident target. Physical multi-GPU execution and performance
 have not been measured.
+
+### Model reference for subsequent allocation experiments
+
+Use the [LPSim + MOBIL reference v1](../research/multigpu/mobil_baseline/README.md)
+for new model-consistent comparisons. It explicitly enables MOBIL and freezes its
+parameters while retaining the historical no-MOBIL reference. The local reference
+is not evidence of physical multi-GPU correctness or an allocator improvement.
