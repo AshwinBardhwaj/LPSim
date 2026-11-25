@@ -1,4 +1,26 @@
-# Multi-GPU preparation: a validated three-partition protocol
+# Multi-GPU research index
+
+Updated November 25, 2026. The original preparation notes below describe the
+October 27 checkpoint, not the current extent of completed experiments.
+
+| Study | Scope |
+|---|---|
+| [Hardware baseline](hardware_baseline/) | Modal A100 topology and device measurements |
+| [A100 study](a100_study/) | Physical correctness and concurrent execution experiments |
+| [Local scaling](local_scaling/) | Owned/ghost work and paper-style policy comparisons |
+| [Exchange study](exchange_study/) | Packing, transfer and membership optimizations |
+| [Cost policies](cost_policies/) | Work and boundary-volume proxies |
+| [Boundary maintenance](boundary_maintenance/) | Boundary-list maintenance experiments |
+| [Prior study](prior_study/) | Varied demand, selection and held-out prediction tests |
+| [Shadow study](shadow_study/) | Reactive/forecast proposals without live migration |
+| [Resident exchange](gpu_resident_exchange/) | New CUDA P2P slot backend; physical validation outstanding |
+| [MOBIL baseline candidate](mobil_baseline/) | Model-cost measurements; full-horizon reference mismatch unresolved |
+
+See the [root README](../../README.md) for measured findings, commit references
+and next steps. Physical results for earlier transports do not validate the newer
+resident/MOBIL backend.
+
+## Historical October 27 preparation checkpoint
 
 This directory prepares LPSim for testing on three A100 GPUs. It implements independent partition buffers and explicit host-staged boundary messages on the Jetson, with the original simulator running separately as a timestep-by-timestep oracle. It does not yet implement an optimized concurrent peer-transport backend or demonstrate a multi-GPU speedup.
 
