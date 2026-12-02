@@ -336,3 +336,15 @@ If LPSim contributes to your work, please cite the relevant paper(s):
 ## License
 
 MIT
+
+## Choose base LPSim, MOBIL, or full RL
+
+[`tools/traffic_model.py`](tools/traffic_model.py) provides explicit `base`, `mobil`,
+and `rl` build/run options. The RL option integrates the pinned full controller
+from [st03liuhao/gpu-accelerated-traffic-sim](https://github.com/st03liuhao/gpu-accelerated-traffic-sim),
+including acceleration offsets and timed lateral maneuvers. It builds the upstream
+patch in isolation; base/MOBIL retain our physical-junction backend.
+
+These backends have different intersection and motion semantics and input schemas;
+this is not yet a matched-physics or multi-GPU RL comparison. See
+[traffic model setup and scope](docs/TRAFFIC_MODELS.md) for commands and provenance.

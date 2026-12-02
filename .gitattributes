@@ -2,3 +2,8 @@ notebooks/ linguist-vendored
 data/ linguist-vendored
 docs/network.json linguist-generated
 docs/trips.json linguist-generated
+
+# Preserve byte-exact upstream source/patch hashes and generated CSV fixtures.
+third_party/lcrl/** -text -whitespace
+data/networks/rl_full_smoke/*.csv -text whitespace=cr-at-eol
+data/networks/rl_signal_smoke/*.csv -text whitespace=cr-at-eol

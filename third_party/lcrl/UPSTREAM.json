@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/st03liuhao/gpu-accelerated-traffic-sim",
+  "revision": "c8823b9600fc3a6401498d6dce0f221ef8f88b6c",
+  "lpsim_base": "2fc388a4f638144e92f870f1acfa9f6e48c57ea5",
+  "files": {
+    "README.md": "0a52abd7847ac008282e1bf8ee506fbfad4d9077b1570105b4212ff1c59180bd",
+    "lcrl/policy.py": "b448943199d7c6f6d908fb43b9854091ec668cab69e1e4e16f1229b53439079a",
+    "lcrl/scenarios.py": "f8ca115a9f1597d15641c3035005b77e5c206d34fe74ab84fc466eef7f4d44ed",
+    "lcrl/config.py": "e96451faae6390b8bab3a6b9970f1a14291970dd6e9d8f6ef781bc3509a1f52e",
+    "lcrl/visualize_ix.py": "19092771cf8dcd5272197e6c14f5b469dc81fb113d4b256ea389a042aa782dd0",
+    "lcrl/export_cuda.py": "956513b0ed74caf76d14faaa07ef2d2b6c30a033c78e1fb4891d006a51e32a76",
+    "lcrl/intersection.py": "04a44b11607811cd55139987e8a50f3dac6ce6e47916a477d42edee07b7a3ef6",
+    "lcrl/train.py": "b56e9d44b8c0158b3f97d858ef23c3ef80ed95ce0c3714c464fe85f546151493",
+    "lcrl/graph.py": "e945afddc08591873aab0850b6ef1b72b5cca60fc63f596ec93dca39a0da6355",
+    "lcrl/ix_env.py": "b06b4f30ba255bdacb781bad207a80333b141c04baac935298ff5b60f8c89021",
+    "lcrl/neighbours.py": "5e712f2d9ceecf53bb45824be5c01e9b08f181f42a58e5c62ee5c6115aa159f1",
+    "lcrl/fuse.py": "cc3f6c914591b88e909c5b5e0f53c18e7c14ab8c925274a47e499a13b00b6af5",
+    "lcrl/visualize.py": "910468d1e1f67b9db35231bf0b946224a703858ee9e12a2220568b2c72d97f6f",
+    "lcrl/env.py": "5cfa551d64082999ef23c46e4487c0d9bf30f8c3eb70ff34351ec3da5ca38d74",
+    "lcrl/evaluate.py": "8828d02c268fa0293190eb36dec382e05f2155a44fe08f4d79b57de1c2391a62",
+    "lcrl/__init__.py": "059f6772a8d47ddc4f55e9b47b79c390488aee14bdc28e67d0bed15ecc38a85a",
+    "lcrl/csrc/neighbours.cpp": "9590e7ea83da357475fa15122cf36f83acd9d6dcc66909c4c7c3971bf269b898",
+    "lcrl/csrc/neighbours.cu": "a2c76a5130d1685128044c6447310854086c16874cf0625837f410f248ab5af4",
+    "tools/make_ix_network.py": "2172a8725832f7536ce17eac58f5bb1f9742be4c2ba3daadbcf7c8975589dd62",
+    "tools/make_fwy_network.py": "b6982ad4a8d03f5da70392f2348d485399421a931232553df2e1f6695de0a9d6",
+    "tools/lpsim_intersections.py": "e83a89c35cc8d26f8b6d8d3f1df0b8c10ca00fb6d7de4340e61b3ecd8ac3123f",
+    "tools/patches/lpsim.patch": "c8521f83a3a29900bf72441695cf527fd0dd0fc6817853fd199a2ea488669801",
+    "docs/LPSIM_INTEGRATION.md": "8a6e253bf6371d444dcc3199a4c532570c8f9311923c62068e8b784c61d0cf83",
+    "docs/INTERSECTIONS.md": "79ce0b7164f76bda585f0184fc1824f2f89aa4a21ae74fa3129143a31ca7e736"
+  },
+  "license": "No upstream license file was present. Vendored files retain upstream ownership; not relicensed under this repository MIT license."
+}

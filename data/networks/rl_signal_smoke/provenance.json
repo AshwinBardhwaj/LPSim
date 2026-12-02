@@ -1,0 +1,29 @@
+{
+  "upstream": "c8823b9600fc3a6401498d6dce0f221ef8f88b6c",
+  "generator": "third_party/lcrl/tools/make_ix_network.py",
+  "arguments": [
+    "--legs",
+    "4",
+    "--lanes",
+    "2",
+    "--control",
+    "signal",
+    "--vph",
+    "600",
+    "--hours",
+    ".03"
+  ],
+  "kind": "synthetic integration fixture",
+  "files": {
+    "nodes.csv": "bc2d3e42a3e8d1bc7999c8db3701c47669371a1f133506c276bd81f1313d90a0",
+    "ix_legs.csv": "4d67ee7b4c15d52b7bc17aa628513fcd59b4719bfdc59f41d528e5b6b0adde91",
+    "ix_conflicts.csv": "2c0a67817e9ba4d1fcbcf4900f1268b610673d51c8e9ca70df79e92bd99536a4",
+    "ix_paths.csv": "d48bb0e325bbd49bf215f33d2fd84d1bfad55e4682a35dd37d37b8754f77f93d",
+    "edge_attrs.csv": "c3d39c0b022a2d9744d50f759af309d385155cf1fb65645b250ec45a7bc29e63",
+    "ix_nodes.csv": "7d3f198a55e6872d276526b2edc8271efbb098b975e16c9fbae50e04cd490765",
+    "ix_phases.csv": "b7df25d125a8505532e68ab5b512e3a19b7a8ee960044bc50eca5fbf8f2c98d7",
+    "edges.csv": "0ebd69002408eade7f33d6245c7e71417d1826fc864eeba10c55fe188c817382",
+    "od_demand.csv": "5c3bbec83b3d1ccba755f6e9d6f1c399aa1e8994258aff9fde366f10a55f3a72",
+    "edge_curves.csv": "b27a2e4d40aab67e64c4db94b239a513091f8acee22cad0e782c4eb1a28fb0b1"
+  }
+}

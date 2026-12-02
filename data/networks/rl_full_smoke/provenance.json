@@ -1,0 +1,22 @@
+{
+  "generator": "third_party/lcrl/tools/make_fwy_network.py",
+  "upstream": "c8823b9600fc3a6401498d6dce0f221ef8f88b6c",
+  "arguments": [
+    "--vph",
+    "900",
+    "--ramp-vph",
+    "150",
+    "--hours",
+    ".03",
+    "--seed",
+    "1"
+  ],
+  "kind": "synthetic smoke fixture, not calibrated traffic",
+  "files": {
+    "nodes.csv": "50efc39bdc4b0f490ef3c07a73ae25521bdbef728953760aa0ffeddc0edfe976",
+    "lane_links.csv": "8a431c14dd75051bf8166d3ebc4f036f332d1f49bc30edc46dba65770b37b41b",
+    "edge_lanes.csv": "a51d21cd1c50f23367d43e055f345250100bb0e5605d4f731e8bc2bed3f89942",
+    "edges.csv": "dd82811db3f52a7cebec676c30b8ed90d7195427ae7943611589de97a85e1d25",
+    "od_demand.csv": "d48cf10a419930f55ddb1667201a75e9a8e4a6aa03761f738fdcbd0802cacc29"
+  }
+}
