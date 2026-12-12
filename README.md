@@ -17,6 +17,9 @@ This fork: [AshwinBardhwaj/LPSim](https://github.com/AshwinBardhwaj/LPSim).
 Commit links below identify implementations/checkpoints, not dates of every run.
 Generated reports and raw artifacts remain local and are not bundled in Git.
 
+Ongoing work and the ordered next steps are recorded in the
+[research journal](docs/RESEARCH_JOURNAL.md), started December 11, 2026.
+
 ## Research changes and checkpoints
 
 | Work | Implementation / finding | Commit |
