@@ -87,7 +87,9 @@ visibility and version; ordinary flag polling is not used.
 
 ## Success criteria
 
-Primary project result: complete-step time beating the original single GPU and
-the local-framework single GPU on matched workloads, with 2/3-GPU scaling reported.
+(Revised 2026-12-18: the project is multi-GPU only; see research/multigpu/phase1_boundary/.)
+Primary project result: multi-GPU complete-step time and scaling across GPU counts,
+with exchange cost shown to scale with boundary traffic, compared against other
+multi-GPU configurations on the same backend. Single-GPU runs are not reported.
 Intermediate gains versus the old multi-GPU backend are useful evidence, not project
 success. No 5% threshold is treated as a scaling target or promised result.

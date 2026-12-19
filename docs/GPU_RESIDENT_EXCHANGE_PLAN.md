@@ -169,11 +169,12 @@ to distinguish execution-engine gains from allocation-policy gains.
   paired repeat-level interval excluding zero, no correctness failure, and no
   target workload >5% slower for a universal default. Retain workload-specific
   candidates explicitly if they do not meet the universal gate.
-- Separately report whether any multi-GPU candidate beats both single-GPU
-  baselines. Relative multi-GPU improvement is not proof of useful strong scaling.
-  Primary project success requires beating the single-GPU baseline on matched
-  workloads; a 5% improvement over a slow multi-GPU implementation does not satisfy
-  that objective. No target speedup is promised in advance.
+- (Revised 2026-12-18: the project is multi-GPU only; see research/multigpu/phase1_boundary/.) Single-GPU baselines are not run or
+  reported. Primary success is multi-GPU: exchange cost that scales with boundary
+  traffic (Phase 1 cost model), scaling across GPU counts and nodes, and later
+  allocation gains measured against other multi-GPU maps on the same backend.
+  A 5% improvement over a slow multi-GPU implementation is not that result.
+  No target speedup is promised in advance.
 
 ## Scope and execution order
 

@@ -54,5 +54,5 @@ Verified-run wall times include reference work and are not performance evidence.
 4. Use traces to justify further splitting of interior motion/junction work and
    persistent radix workspaces. Current neighbor scheduling still has host launch
    submission and possible library-internal synchronization.
-5. Claim useful scaling only after beating both single-GPU baselines on matched
-   workloads. No speedup or default-backend promotion is claimed at this stage.
+5. Claim useful scaling only from multi-GPU comparisons on the same backend
+   (GPU counts, maps, schedules) (Revised 2026-12-18: the project is multi-GPU only; see research/multigpu/phase1_boundary/.) No speedup or default-backend promotion is claimed at this stage.

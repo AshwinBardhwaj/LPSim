@@ -6,6 +6,45 @@ commits and artifact locations; keep generated binaries and raw outputs outside
 Git. Preserve failed checks alongside successful runs. Do not combine speedups
 from different workloads or confuse backend improvements with allocation gains.
 
+## 2026-12-18 — Phase 1 implementation: boundary-cost baseline
+
+Source: this commit (`research/multigpu/phase1_boundary/`). Planned work and
+completed checks are labelled separately; **no GPU run was made**.
+
+**Decisions.** The project is multi-GPU only: single-GPU runs are not run or
+reported, and the "beat one GPU" success criterion is withdrawn from the resident
+exchange docs. The multi-GPU baseline keeps our model features (physical
+junctions, signal plan, IDM, parallel junction arbitration, optional MOBIL) and
+drops every optimization we added on top of LPSim: motion-context indexes,
+request sorting, comparator/radix leader sorting, compact state, layout/memory
+policies, gating/multi-rate, incremental leaders and slot-view rebuilds. Neighbour
+lookups use base LPSim's lane-map approach (1 m cells per lane and connector) instead
+of the O(n²) all-vehicle scans in the original feature code.
+
+**Question.** With a GPU-resident exchange on that baseline, does exchange time
+grow with boundary records and migrations, with a small fixed term?
+
+**Changes.** Baseline physics generated from the feature source (only lookups
+and stable-ID ties change). Lane-map, stop-line arbitration, per-GPU slots and the
+resident exchange for 1–8 ranks, `barrier` and `neighbor` schedules. Per-stage CUDA-event
+traces, boundary/migration/membership counters, a brute-force oracle
+(`VERIFY=1`), map generator with a 40× spread in cut lanes, run matrix and
+cost-model fit with run-level bootstrap.
+
+**Checks completed (CPU only).** Lane-map lookups matched brute force in about 990k
+randomized cases, including equal-position ties. Generated kernels reverse to the
+feature source byte-for-byte. Baseline sources reference no optimization.
+Host-side clang CUDA syntax check of `baseline.cu` passed with CUDA 12.4 headers. 12/12
+Python tests passed.
+
+**Not done.** nvcc device compilation; any GPU execution; oracle equality on
+GPUs; timings; cost-model fit on real data.
+
+**Next action.** Build with `build.sh` on a CUDA machine. Run `--logical` verification
+on Berkeley 8,192 (with and without MOBIL), then the physical 2/3-GPU matrix with
+the grow/blocks/random/round_robin maps, then `cost_model.py`. Fix exit thresholds
+(defaults R² ≥ 0.8, fixed share ≤ 0.5) before looking at the fit.
+
 ## 2026-12-11 — consolidated checkpoint and next steps
 
 This entry summarizes existing work; no new simulation or cloud experiment was

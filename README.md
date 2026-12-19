@@ -19,6 +19,10 @@ Generated reports and raw artifacts remain local and are not bundled in Git.
 
 Ongoing work and the ordered next steps are recorded in the
 [research journal](docs/RESEARCH_JOURNAL.md), started December 11, 2026.
+The current multi-GPU work is [Phase 1](research/multigpu/phase1_boundary/README.md):
+a lane-map baseline with our model features but none of our optimizations, on
+the GPU-resident exchange, to test whether exchange cost scales with boundary
+traffic. It is implemented and CPU-tested but has not run on GPUs yet.
 
 ## Research changes and checkpoints
 

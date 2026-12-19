@@ -15,6 +15,7 @@ October 27 checkpoint, not the current extent of completed experiments.
 | [Shadow study](shadow_study/) | Reactive/forecast proposals without live migration |
 | [Resident exchange](gpu_resident_exchange/) | New CUDA P2P slot backend; physical validation outstanding |
 | [MOBIL baseline candidate](mobil_baseline/) | Model-cost measurements; full-horizon reference mismatch unresolved |
+| [Phase 1 boundary baseline](phase1_boundary/) | Lane-map baseline without our optimizations on the resident exchange; boundary cost model. CPU-tested, not yet run on GPUs |
 
 See the [root README](../../README.md) for measured findings, commit references
 and next steps. Physical results for earlier transports do not validate the newer
